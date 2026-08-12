@@ -1,1 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khadim Mobile Shop - Digital Catalog</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #0d6efd;
+            --secondary-color: #198754;
+            --dark-color: #212529;
+            --light-bg: #f8f9fa;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--light-bg);
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        .product-card {
+            background: white;
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            overflow: hidden;
+            height: 100%;
+        }
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        .product-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            color: white;
+            z-index: 1;
+        }
+        .img-container {
+            background-color: #eceff1;
+            padding: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 240px;
+        }
+        .product-img {
+            max-height: 100%;
+            max-width: 100%;
+            object-fit: contain;
+        }
+        .whatsapp-btn {
+            background-color: #25D366;
+            color: white;
+            border: none;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+        .whatsapp-btn:hover {
+            background-color: #128C7E;
+            color: white;
+        }
+        .footer-banner {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 40px 0;
+        }
+    </style>
+</head>
+<body>
 
+    <!-- Top Info Bar -->
+    <div class="bg-dark text-white py-2 font-monospace text-center small">
+        <i class="fab fa-whatsapp text-success me-2"></i> Fast Delivery & Best Rates Across the Region!
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary fs-3" href="#"><i class="fas fa-mobile-alt me-2"></i>KHADIM MOBILE</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#shop">Our Catalog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero-section">
+        <div class="container">
+            <span class="badge bg-warning text-dark mb-3 px-3 py-2 rounded-pill fw-bold text-uppercase">Welcome to Khadim Mobile Shop</span>
+            <h1 class="display-4 fw-bold mb-3">Apni Marzi Ka Mobile Phone Kharidein</h1>
+            <p class="lead text-white-50 mb-4 mb-dd-5">Best Prices, Genuine Products, and Verified Smartphones Online Directory.</p>
+            <a href="#shop" class="btn btn-primary btn-lg px-5 py-3 rounded-pill shadow">View Catalog Below</a>
+        </div>
+    </header>
+
+    <!-- Short Intro Stats -->
+    <section class="py-5 bg-white text-center shadow-sm">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-6 col-md-3">
+                    <h3 class="fw-bold text-primary">100%</h3>
+                    <p class="text-muted mb-0">Original Phones</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h3 class="fw-bold text-primary">Fast</h3>
+                    <p class="text-muted mb-0">Order Processing</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h3 class="fw-bold text-primary">Best</h3>
+                    <p class="text-muted mb-0">Market Rates</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h3 class="fw-bold text-primary">24/7</h3>
+                    <p class="text-muted mb-0">WhatsApp Support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Catalog Section -->
+    <section id="shop" class="container py-5 my-3">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold text-dark position-relative d-inline-block">Hamari Latest Products</h2>
+            <p class="text-muted">Niche diye gaye products check karein aur direct order karne ke liye button par click karein.</p>
+        </div>
+
+        <!-- 10 Product Grid Items -->
+        <div class="row g-4">
+            
+            <!-- Item 1 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card product-card position-relative">
+                    <span class="product-badge bg-danger">New Launch</span>
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=500&auto=format&fit=crop&q=60" alt="iPhone 15 Pro" class="product-img">
+                    </div>
+                    <div class="card-body d-flex flex-column p-4">
+                        <span class="text-primary fw-bold text-uppercase small">Apple</span>
+                        <h5 class="card-title fw-bold my-2">iPhone 15 Pro Max</h5>
+                        <p class="text-muted small">256GB Storage, Titanium Body, Official Warranty.</p>
+                        <h4 class="text-dark fw-bold mb-3 mt-auto">Rs. 435,000</h4>
+                        <a href="https://wa.me/923000000000?text=I+want+to+order+iPhone+15+Pro+Max" target="_blank" class="btn whatsapp-btn w-100 py-2 rounded-3"><i class="fab fa-whatsapp me-2"></i>Order via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card product-card position-relative">
+                    <span class="product-badge bg-success">Best Seller</span>
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=500&auto=format&fit=crop&q=60" alt="Samsung Ultra" class="product-img">
+                    </div>
+                    <div class="card-body d-flex flex-column p-4">
+                        <span class="text-primary fw-bold text-uppercase small">Samsung</span>
+                        <h5 class="card-title fw-bold my-2">Samsung Galaxy S24 Ultra</h5>
+                        <p class="text-muted small">12GB RAM, 512GB, AI Features Enabled, S-Pen included.</p>
+                        <h4 class="text-dark fw-bold mb-3 mt-auto">Rs. 385,000</h4>
+                        <a href="https://wa.me/923000000000?text=I+want+to+order+Samsung+S24+Ultra" target="_blank" class="btn whatsapp-btn w-100 py-2 rounded-3"><i class="fab fa-whatsapp me-2"></i>Order via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card product-card position-relative">
+                    <span class="product-badge bg-primary">Hot Deal</span>
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500&auto=format&fit=crop&q=60" alt="Google Pixel" class="product-img">
+                    </div>
+                    <div class="card-body d-flex flex-column p-4">
+                        <span class="text-primary fw-bold text-uppercase small">Google</span>
+                        <h5 class="card-title fw-bold my-2">Google Pixel 8 Pro</h5>
+                        <p class="text-muted small">Pure Android Experience, 128GB, Flagship Camera.</p>
+                        <h4 class="text-dark fw-bold mb-3 mt-auto">Rs. 198,000</h4>
+                        <a href="https://wa.me/923000000000?text=I+want+to+order+Google+Pixel+8+Pro" target="_blank" class="btn whatsapp-btn w-100 py-2 rounded-3"><i class="fab fa-whatsapp me-2"></i>Order via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card product-card position-relative">
+                    <span class="product-badge bg-secondary">Budget Phone</span>
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500&auto=format&fit=crop&q=60" alt="Redmi Note" class="product-img">
+                    </div>
+                    <div class="card-body d-flex flex-column p-4">
+                        <span class="text-primary fw-bold text-uppercase small">Xiaomi</span>
+                        <h5 class="card-title fw-bold my-2">Redmi Note 13 Pro</h5>
+                        <p class="text-muted small">200MP Camera, 8GB RAM, 256GB Box Pack Mobile.</p>
+                        <h4 class="text-dark fw-bold mb-3 mt-auto">Rs. 74,999</h4>
+                        <a href="https://wa.me/923000000000?text=I+want+to+order+Redmi+Note+13+Pro" target="_blank" class="btn whatsapp-btn w-100 py-2 rounded-3"><i class="fab fa-whatsapp me-2"></i>Order via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card product-card position-relative">
+                    <span class="product-badge bg-dark">Premium Stock</span>
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1565630916779-e303be97b6f5?w=500&auto=format&fit=crop&q=60" alt="OnePlus" class="product-img">
+                    </div>
+                    <div class="card-body d-flex flex-column p-4">
+                        <span class="text-primary fw-bold text-uppercase small">OnePlus</span>
+                        <h5 class="card-title fw-bold my-2">OnePlus 12 R</h5>
+                        <p class="text-muted small">Fluid AMOLED Screen, Snapdragon Processor, Smooth Performance.</p>
+                        <h4 class="text-dark fw-bold mb-3 mt-auto">Rs. 165,000</h4>
+                        <a href="https://wa.me/923000000000?text=I+want+to+order+OnePlus+12R" target="_blank" class="btn whatsapp-btn w-100 py-2 rounded-3"><i class="fab fa-whatsapp me-2"></i>Order via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card product-card position-relative">
+                    <span class="product-badge bg-info">Popular</span>
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500&auto=format&fit=crop&q=60" alt="Infinix Note" class="product-img">
+                    </div>
+                    <div class="card-body d-flex flex-column p-4">
+                        <span class="text-primary fw-bold text-uppercase small">Infinix</span>
+                        <h5 class="card-title fw-bold my-2">Infinix Note 40</h5>
+                        <p class="text-muted small">Fast Wireless Charging, 8GB+256GB Big Screen Choice.</p>
+                        <h4 class="text-dark fw-bold mb-3 mt-auto">Rs. 54,999</h4>
+                        <a href="https://wa.me/923000000000?text=I+want+to+order+Infinix+Note+40" target="_blank" class="btn whatsapp-btn w-100 py-2 rounded-3"><i class="fab fa-whatsapp me-2"></i>Order via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 7 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card product-card position-relative">
+                    <span class="product-badge bg-warning text-dark">Special Discount</span>
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500&auto=format&fit=crop&q=60" alt="Tecno Camon" class="product-img">
+                    </div>
+                    <div class="card-body d-flex flex-column p-4">
+                        <span class="text-primary fw-bold text-uppercase small">Tecno</span>
+                        <h5 class="card-title fw-bold my-2">Tecno Camon 30</h5>
+                        <p class="text-muted small">Excellent Night Camera Phone, Aesthetic Premium Look Design.</p>
+                        <h4 class="text-dark fw-bold mb-3 mt-auto">Rs. 49,500</h4>
+                        <a href="https://wa.me/923000000000?text=I+want+to+order+Tecno+Camon+30" target="_blank" class="btn whatsapp-btn w-100 py-2 rounded-3"><i class="fab fa-whatsapp me-2"></i>Order via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 8 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card product-card position-relative">
+                    <span class="product-badge bg-secondary">Accessory</span>
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500&auto=format&fit=crop&q=60" alt="Airpods" class="product-img">
+                    </div>
+                    <div class="card-body d-flex flex-column p-4">
+                        <span class="text-primary fw-bold text-uppercase small">Audio</span>
+                        <h5 class="card-title fw-bold my-2">Wireless Airbuds Pro</h5>
+                        <p class="text-muted small">Active Noise Cancellation, Deep Bass, 24 Hours Battery Life.</p>
+                        <h4 class="text-dark fw-bold mb-3 mt-auto">Rs. 6,500</h4>
+                        <a href="https://wa.me/923000000000?text=I+want+to+order+Wireless+Airbuds+Pro" target="_blank" class="btn whatsapp-btn w-100 py-2 rounded-3"><i class="fab fa-whatsapp me-2"></i>Order via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 9 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card product-card position-relative">
+                    <span class="product-badge bg-secondary">Accessory</span>
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?w=500&auto=format&fit=crop&q=60" alt="Smartwatch" class="product-img">
+                    </div>
+                    <div class="card-body d-flex flex-column p-4">
+                        <span class="text-primary fw-bold text-uppercase small">Gadgets</span>
+                        <h5 class="card-title fw-bold my-2">Ultra Smart Watch Series 9</h5>
+                        <p class="text-muted small">HD Display, Heart Rate Tracker, Full Fitness Mode tracking.</p>
+                        <h4 class="text-dark fw-bold mb-3 mt-auto">Rs. 8,999</h4>
+                        <a href="https://wa.me/923000000000?text=I+want+to+order+Smart+Watch+Series+9" target="_blank" class="btn whatsapp-btn w-100 py-2 rounded-3"><i class="fab fa-whatsapp me-2"></i>Order via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 10 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card product-card position-relative">
+                    <span class="product-badge bg-danger">Power</span>
+                    <div class="img-container">
+                        <img src="https://images.unsplash.com/photo-1609592424085-f6df501df7df?w=500&auto=format&fit=crop&q=60" alt="Powerbank" class="product-img">
+                    </div>
+                    <div class="card-body d-flex flex-column p-4">
+                        <span class="text-primary fw-bold text-uppercase small">Anker</span>
+                        <h5 class="card-title fw-bold my-2">20,000 mAh Fast Powerbank</h5>
+                        <p class="text-muted small">22.5W Fast Charging Support, Dual Output Ports.</p>
+                        <h4 class="text-dark fw-bold mb-3 mt-auto">Rs. 5,500</h4>
+                        <a href="https://wa.me/923000000000?text=I+want+to+order+Fast+Powerbank" target="_blank" class="btn whatsapp-btn w-100 py-2 rounded-3"><i class="fab fa-whatsapp me-2"></i>Order via WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-white py-5 shadow-sm">
+        <div class="container text-center max-width-700" style="max-width: 700px;">
+            <h2 class="fw-bold mb-3">About Khadim Mobile Shop</h2>
+            <p class="text-muted">Hamari dukan par tamam kism ke smartphones aur genuine mobile accessories munasib daam mein dastiyab hain. Hamara maqsad apne customers ko 100% original aur bahrpusa samaan faraham karna hai. Online order karein aur poore ilaqa mein fast safe delivery hasil karein.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <footer id="contact" class="footer-banner text-center">
+        <div class="container">
+            <h3 class="fw-bold mb-3">Contact Us / Order Now</h3>
+            <p class="mb-4">Koi bhi sawal poochna ho ya custom order dena ho, direct contact karein:</p>
+            <div class="d-flex justify-content-center gap-3 flex-wrap mb-4">
+                <span class="badge bg-secondary p-3 fs-6"><i class="fas fa-phone me-2"></i> Call: +92 300 1234567</span>
+                <span class="badge bg-success p-3 fs-6"><i class="fab fa-whatsapp me-2"></i> WhatsApp: Open Chat</span>
+                <span class="badge bg-primary p-3 fs-6"><i class="fas fa-map-marker-alt me-2"></i> Main Bazaar Shop</span>
+            </div>
+            <hr class="border-secondary opacity-25">
+            <p class="text-white-50 small mb-0">&copy; 2026 Khadim Mobile Shop. Designed Elegantly for Demo Presentation.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
